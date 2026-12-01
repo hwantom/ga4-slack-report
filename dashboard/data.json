@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-11-30 14:42:17 (KST)",
+  "updated_at": "2026-12-01 22:41:13 (KST)",
   "kpi": {
     "users": 1,
     "sessions": 1,
-    "page_views": 1,
+    "page_views": 3,
     "key_events": 0
   },
   "changes": {
     "users": {
       "current": 1,
-      "previous": 0,
-      "rate": 100.0,
-      "rate_str": "▲ 100.0%"
+      "previous": 1,
+      "rate": 0.0,
+      "rate_str": "- 0.0%"
     },
     "sessions": {
       "current": 1,
-      "previous": 0,
-      "rate": 100.0,
-      "rate_str": "▲ 100.0%"
+      "previous": 1,
+      "rate": 0.0,
+      "rate_str": "- 0.0%"
     },
     "page_views": {
-      "current": 1,
-      "previous": 0,
-      "rate": 100.0,
-      "rate_str": "▲ 100.0%"
+      "current": 3,
+      "previous": 1,
+      "rate": 200.0,
+      "rate_str": "▲ 200.0%"
     },
     "key_events": {
       "current": 0,
@@ -52,6 +52,11 @@
       "date": "2026-11-29",
       "users": 1,
       "sessions": 1
+    },
+    {
+      "date": "2026-11-30",
+      "users": 1,
+      "sessions": 1
     }
   ],
   "traffic_sources": [
@@ -69,6 +74,11 @@
       "source": "instagram",
       "sessions": 1,
       "users": 1
+    },
+    {
+      "source": "map",
+      "sessions": 1,
+      "users": 1
     }
   ],
   "top_pages": [
@@ -79,11 +89,21 @@
     },
     {
       "path": "/map.html",
+      "views": 2,
+      "users": 2
+    },
+    {
+      "path": "/",
       "views": 1,
       "users": 1
     },
     {
       "path": "/shop/hyojamart",
+      "views": 1,
+      "users": 1
+    },
+    {
+      "path": "/stores.html",
       "views": 1,
       "users": 1
     }
