@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-08 18:24:40 (KST)",
+  "updated_at": "2026-12-09 18:02:13 (KST)",
   "kpi": {
-    "users": 1,
-    "sessions": 1,
-    "page_views": 1,
+    "users": 0,
+    "sessions": 0,
+    "page_views": 0,
     "key_events": 0
   },
   "changes": {
     "users": {
-      "current": 1,
-      "previous": 4,
-      "rate": -75.0,
-      "rate_str": "▼ 75.0%"
+      "current": 0,
+      "previous": 1,
+      "rate": -100.0,
+      "rate_str": "▼ 100.0%"
     },
     "sessions": {
-      "current": 1,
-      "previous": 4,
-      "rate": -75.0,
-      "rate_str": "▼ 75.0%"
+      "current": 0,
+      "previous": 1,
+      "rate": -100.0,
+      "rate_str": "▼ 100.0%"
     },
     "page_views": {
-      "current": 1,
-      "previous": 5,
-      "rate": -80.0,
-      "rate_str": "▼ 80.0%"
+      "current": 0,
+      "previous": 1,
+      "rate": -100.0,
+      "rate_str": "▼ 100.0%"
     },
     "key_events": {
       "current": 0,
@@ -33,11 +33,6 @@
     }
   },
   "trends_7d": [
-    {
-      "date": "2026-12-01",
-      "users": 1,
-      "sessions": 1
-    },
     {
       "date": "2026-12-02",
       "users": 2,
@@ -72,8 +67,8 @@
   "traffic_sources": [
     {
       "source": "(direct)",
-      "sessions": 6,
-      "users": 6
+      "sessions": 5,
+      "users": 5
     },
     {
       "source": "m.facebook.com",
@@ -104,8 +99,8 @@
     },
     {
       "path": "/map.html",
-      "views": 3,
-      "users": 3
+      "views": 2,
+      "users": 2
     },
     {
       "path": "/shop/juangangjeonju",
