@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 21:31:11 (KST)",
+  "updated_at": "2026-12-11 22:12:48 (KST)",
   "kpi": {
     "users": 0,
     "sessions": 0,
@@ -34,11 +34,6 @@
   },
   "trends_7d": [
     {
-      "date": "2026-12-03",
-      "users": 1,
-      "sessions": 1
-    },
-    {
       "date": "2026-12-04",
       "users": 1,
       "sessions": 1
@@ -69,11 +64,6 @@
       "source": "qr",
       "sessions": 2,
       "users": 2
-    },
-    {
-      "source": "ig",
-      "sessions": 1,
-      "users": 1
     }
   ],
   "top_pages": [
@@ -86,11 +76,6 @@
       "path": "/map.html",
       "views": 2,
       "users": 2
-    },
-    {
-      "path": "/",
-      "views": 1,
-      "users": 1
     },
     {
       "path": "/shop/juangangjeonju",
