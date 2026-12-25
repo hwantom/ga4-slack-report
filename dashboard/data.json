@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 13:33:12 (KST)",
+  "updated_at": "2026-12-25 13:13:02 (KST)",
   "kpi": {
     "users": 0,
     "sessions": 0,
@@ -34,11 +34,6 @@
   },
   "trends_7d": [
     {
-      "date": "2026-12-17",
-      "users": 2,
-      "sessions": 2
-    },
-    {
       "date": "2026-12-18",
       "users": 0,
       "sessions": 1
@@ -62,16 +57,11 @@
   "traffic_sources": [
     {
       "source": "qr",
-      "sessions": 5,
-      "users": 2
-    },
-    {
-      "source": "(direct)",
-      "sessions": 1,
+      "sessions": 4,
       "users": 1
     },
     {
-      "source": "m.facebook.com",
+      "source": "(direct)",
       "sessions": 1,
       "users": 1
     }
@@ -79,13 +69,13 @@
   "top_pages": [
     {
       "path": "/index.html",
-      "views": 7,
-      "users": 2
+      "views": 6,
+      "users": 1
     },
     {
       "path": "/",
-      "views": 2,
-      "users": 2
+      "views": 1,
+      "users": 1
     },
     {
       "path": "/map.html",
