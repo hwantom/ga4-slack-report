@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 12:52:35 (KST)",
+  "updated_at": "2026-12-28 13:17:36 (KST)",
   "kpi": {
     "users": 0,
     "sessions": 0,
@@ -34,11 +34,6 @@
   },
   "trends_7d": [
     {
-      "date": "2026-12-20",
-      "users": 1,
-      "sessions": 1
-    },
-    {
       "date": "2026-12-21",
       "users": 0,
       "sessions": 1
@@ -47,25 +42,15 @@
   "traffic_sources": [
     {
       "source": "qr",
-      "sessions": 2,
-      "users": 1
+      "sessions": 1,
+      "users": 0
     }
   ],
   "top_pages": [
     {
       "path": "/index.html",
-      "views": 4,
-      "users": 1
-    },
-    {
-      "path": "/map.html",
       "views": 1,
-      "users": 1
-    },
-    {
-      "path": "/markets.html",
-      "views": 1,
-      "users": 1
+      "users": 0
     }
   ]
 }
